@@ -3,8 +3,8 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "bibliotheca-open-client"
-version = "0.1.1"
+name = "bibliotheca-open-client-essen"
+version = "0.1.2"
 description = "Async Python client for bibliotheca-open.de library accounts"
 readme = "README.md"
 license = "Apache-2.0"
